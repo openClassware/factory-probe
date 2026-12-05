@@ -1,0 +1,13 @@
+{
+  "name": "factory-probe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Probe-Repository der Software Factory: ein minimales Ziel-Repository, an dem die Factory selbst geprüft wird.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
